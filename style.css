@@ -1,0 +1,46 @@
+*{
+    margin: 20px;
+    padding: 10px;
+    box-sizing: border-box;
+    letter-spacing: 0.5px;
+    word-spacing: 1px;
+    background-color: pink;
+    color: rgb(65, 4, 63);
+}
+p,ul{
+    font-size: 1.2em;
+}
+
+.pi{
+    display: flex;
+    margin: 5% 10% 5% 0;
+}
+.pic{
+    padding-left: 150px;
+}
+.exp{
+    margin-top: 50px 200px;
+}
+.e1, .c1{
+    display: flex;
+    margin-top: 10px;
+    line-height: 1.2rem;
+}
+.time{
+    width: 20%;
+}
+.details .resp{
+   padding-left: 50px;
+}
+.details{
+    padding-left: 10px;
+}
+.h4{
+    text-decoration-line: underline;
+}
+body{
+    border: 2px solid black;
+}
+h1{
+    text-decoration: underline wavy;
+}
